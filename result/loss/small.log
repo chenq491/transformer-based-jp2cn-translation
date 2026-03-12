@@ -1,0 +1,64 @@
+---------LOG at 2025-06-20 23:36:26---------
+train:73596  val:24533
+vocabcn:19055  vocabjp:14770
+Epoch: 1, Train loss: 6.706, Val loss: 5.959, Epoch time = 198.824s
+模型已更新并保存为'best_model_ckpt.pth'
+Epoch: 2, Train loss: 5.669, Val loss: 5.279, Epoch time = 197.185s
+模型已更新并保存为'best_model_ckpt.pth'
+Epoch: 3, Train loss: 5.053, Val loss: 4.805, Epoch time = 201.155s
+模型已更新并保存为'best_model_ckpt.pth'
+Epoch: 4, Train loss: 4.581, Val loss: 4.466, Epoch time = 195.595s
+模型已更新并保存为'best_model_ckpt.pth'
+Epoch: 5, Train loss: 4.213, Val loss: 4.234, Epoch time = 200.472s
+模型已更新并保存为'best_model_ckpt.pth'
+Epoch: 6, Train loss: 3.923, Val loss: 4.067, Epoch time = 200.039s
+模型已更新并保存为'best_model_ckpt.pth'
+Epoch: 7, Train loss: 3.682, Val loss: 3.942, Epoch time = 202.875s
+模型已更新并保存为'best_model_ckpt.pth'
+Epoch: 8, Train loss: 3.482, Val loss: 3.886, Epoch time = 199.920s
+模型已更新并保存为'best_model_ckpt.pth'
+Epoch: 9, Train loss: 3.310, Val loss: 3.818, Epoch time = 193.053s
+模型已更新并保存为'best_model_ckpt.pth'
+Epoch: 10, Train loss: 3.161, Val loss: 3.779, Epoch time = 201.483s
+模型已更新并保存为'best_model_ckpt.pth'
+Epoch: 11, Train loss: 3.022, Val loss: 3.751, Epoch time = 199.977s
+模型已更新并保存为'best_model_ckpt.pth'
+Epoch: 12, Train loss: 2.902, Val loss: 3.753, Epoch time = 197.130s
+Epoch: 13, Train loss: 2.800, Val loss: 3.755, Epoch time = 201.124s
+Epoch: 14, Train loss: 2.714, Val loss: 3.788, Epoch time = 201.592s
+Epoch: 15, Train loss: 2.657, Val loss: 3.805, Epoch time = 192.284s
+Epoch: 16, Train loss: 2.611, Val loss: 3.803, Epoch time = 202.437s
+Epoch: 17, Train loss: 2.550, Val loss: 3.784, Epoch time = 203.727s
+Epoch: 18, Train loss: 2.472, Val loss: 3.765, Epoch time = 199.805s
+Epoch: 19, Train loss: 2.409, Val loss: 3.768, Epoch time = 201.338s
+Epoch: 20, Train loss: 2.348, Val loss: 3.792, Epoch time = 199.042s
+Epoch: 21, Train loss: 2.292, Val loss: 3.783, Epoch time = 194.999s
+Epoch: 22, Train loss: 2.243, Val loss: 3.801, Epoch time = 201.680s
+Epoch: 23, Train loss: 2.195, Val loss: 3.812, Epoch time = 198.960s
+Epoch: 24, Train loss: 2.153, Val loss: 3.828, Epoch time = 201.399s
+Epoch: 25, Train loss: 2.113, Val loss: 3.840, Epoch time = 196.719s
+Epoch: 26, Train loss: 2.078, Val loss: 3.858, Epoch time = 198.486s
+Epoch: 27, Train loss: 2.040, Val loss: 3.864, Epoch time = 188.610s
+Epoch: 28, Train loss: 2.006, Val loss: 3.871, Epoch time = 199.194s
+Epoch: 29, Train loss: 1.973, Val loss: 3.883, Epoch time = 198.018s
+Epoch: 30, Train loss: 1.944, Val loss: 3.900, Epoch time = 198.856s
+Epoch: 31, Train loss: 1.917, Val loss: 3.918, Epoch time = 199.269s
+Epoch: 32, Train loss: 1.893, Val loss: 3.934, Epoch time = 198.493s
+Epoch: 33, Train loss: 1.865, Val loss: 3.940, Epoch time = 200.689s
+Epoch: 34, Train loss: 1.842, Val loss: 3.936, Epoch time = 198.007s
+Epoch: 35, Train loss: 1.821, Val loss: 3.963, Epoch time = 201.142s
+Epoch: 36, Train loss: 1.802, Val loss: 3.969, Epoch time = 201.306s
+Epoch: 37, Train loss: 1.779, Val loss: 3.983, Epoch time = 198.266s
+Epoch: 38, Train loss: 1.764, Val loss: 4.006, Epoch time = 191.417s
+Epoch: 39, Train loss: 1.744, Val loss: 4.004, Epoch time = 203.351s
+Epoch: 40, Train loss: 1.725, Val loss: 4.033, Epoch time = 201.342s
+Epoch: 41, Train loss: 1.711, Val loss: 4.035, Epoch time = 200.177s
+Epoch: 42, Train loss: 1.694, Val loss: 4.045, Epoch time = 203.257s
+Epoch: 43, Train loss: 1.679, Val loss: 4.067, Epoch time = 203.486s
+Epoch: 44, Train loss: 1.661, Val loss: 4.068, Epoch time = 203.620s
+Epoch: 45, Train loss: 1.651, Val loss: 4.076, Epoch time = 201.971s
+Epoch: 46, Train loss: 1.633, Val loss: 4.091, Epoch time = 200.584s
+Epoch: 47, Train loss: 1.621, Val loss: 4.100, Epoch time = 204.066s
+Epoch: 48, Train loss: 1.609, Val loss: 4.114, Epoch time = 202.533s
+Epoch: 49, Train loss: 1.595, Val loss: 4.129, Epoch time = 203.191s
+Epoch: 50, Train loss: 1.584, Val loss: 4.134, Epoch time = 203.384s
